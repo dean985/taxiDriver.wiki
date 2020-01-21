@@ -5,4 +5,4 @@ This wiki will explain our game Taxi Driver, a game based on Maze Waze graphs an
 This game's goal is for a player or a NPC to get as many points as possible by capturing gifts. 
 Each gift is going to have a certain value and the car that has the most points is **the winner**!
 
-![](https://pasteboard.co/IR3fN7U.png)
+![](https://i.ibb.co/Xxs2VrL/Annotation-2020-01-22-000913.png)
